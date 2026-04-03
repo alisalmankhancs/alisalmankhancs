@@ -1,7 +1,7 @@
 # 👋 Hi, I'm **Ali Salman Khan**
 
-### 📌 Aspiring AI/ML Engineer | Future Data Scientist  
-### 🎓 High School Sophomore • Full-Time Dual Credit Student (2025–2027)  
+### 📌 Aspiring AI/ML Engineer   
+### 🎓 High School Sophomore • Full-Time Dual Credit Student (2026–2028)  
 ### 🧠 Building real projects while mastering Python, math, and machine learning
 
 ---
@@ -30,7 +30,7 @@ My goal:
 ## 🎯 2025–2026 Goals
 - ✔ Master Python + problem solving  
 - ✔ Build 3–6 real AI/ML projects  
-- ✔ Place into college-level math at ECC  
+- ✔ Place into college-level math at ECC ✅
 - ✔ Start a strong transfer pathway to a top CS/Data Science program  
 - ✔ Grow my GitHub portfolio with consistent commits  
 - ✔ Land my first internship before age 18  
